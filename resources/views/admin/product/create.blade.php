@@ -51,6 +51,7 @@
                             @enderror
 
                             <input type="submit" value="Create Product" class="btn btn-outline-primary w-100">
+                            done
                         </form>
                     </div>
                 </div>
